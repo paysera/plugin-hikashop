@@ -1,3 +1,7 @@
+> **⚠️ DEPRECATED**: This plugin is no longer maintained. Do not install it in a shop.
+> See the [current Paysera plugins](https://developers.paysera.com) or integrate with [lib-webtopay](https://github.com/paysera/lib-webtopay).
+> This repository is archived and will not receive updates, bug fixes, or security patches.
+
 paysera-plugin-hikashop
 =======================
 
